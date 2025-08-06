@@ -1,0 +1,16 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Web Page</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="This is a sample web page.">
+    <meta name="keywords" content="HTML, head, meta, title">
+    <meta name="author" content="Your Name">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Page content goes here -->
+</body>
+</html>
